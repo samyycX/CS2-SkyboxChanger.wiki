@@ -1,3 +1,3 @@
 Welcome to the CS2-SkyboxChanger wiki!
 
-- [Configuration](a)
+- [Configuration](https://github.com/samyycX/CS2-SkyboxChanger/wiki/Configuration)
