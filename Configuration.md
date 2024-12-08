@@ -23,6 +23,7 @@
     "*": "sky_de_nuke",
     "de_dust2": "cs_italy_s2_skybox_2"
   },
+  "MenuPermission": "@skybox/change",
   "ConfigVersion": 2
 }
 ```
@@ -47,3 +48,6 @@ Dictionary structure, map name to skybox string index (the key of the skybox con
 If you set map name to `"*"`, it represents all maps. Notice that other map configs can override this config.
 
 If you set skybox string index to `""`, it represents use the default skybox of that map.
+
+## `MenuPermission`
+The permission required for player to open the change menu, set it to `""` to allow everyone.
